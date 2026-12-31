@@ -2,6 +2,8 @@
 
 # HopVisor MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-hopvisor-hopvisor-mcp-6a0b2891/badge.svg)](https://www.tensorblock.co/mcp/servers/github-hopvisor-hopvisor-mcp-6a0b2891)
+
 **Automate Whop Content Rewards clipping with Claude, ChatGPT or any AI agent.**
 
 [HopVisor](https://hopvisor.com) is an MCP server that automates Whop Content Rewards clipping. Add it to Claude, ChatGPT, Claude Code, Codex, Cursor or any AI agent, and ask in plain words.
