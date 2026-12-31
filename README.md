@@ -1,3 +1,5 @@
+<img src="logo.png" alt="HopVisor logo" width="96">
+
 # HopVisor MCP server
 
 **Automate Whop Content Rewards clipping with Claude, ChatGPT or any AI agent.**
@@ -78,7 +80,7 @@ To make clips, use Code in Claude or Codex in ChatGPT. Claude Code and Cursor wo
 
 ## Price
 
-Free to start, no card needed: 5 campaign searches and 5 analytics runs a month. Clip creation and unlimited use are in Premium. See [pricing](https://hopvisor.com/pricing).
+Free to start, no card needed: 10 campaign searches and 5 analytics runs a month. Clip creation and unlimited use are in Premium. See [pricing](https://hopvisor.com/pricing).
 
 ## Links
 
